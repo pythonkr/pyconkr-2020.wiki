@@ -16,4 +16,6 @@ $ brew install libjpeg
 
 ### zlib 관련 문제가 발생했을 때,
 
+The headers or library files could not be found for zlib, a required dependency when compiling Pillow from source.
+
 https://github.com/python-pillow/Pillow/issues/3438#issuecomment-543812237
