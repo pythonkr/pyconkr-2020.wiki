@@ -26,9 +26,10 @@ https://github.com/python-pillow/Pillow/issues/3438#issuecomment-543812237
 $ export CPATH=`xcrun --show-sdk-path`/usr/include
 ```
 
-### `python manage.py compilemessages` 실행시 에러
+### compilemessages 실행시 에러
 
-```
+```sh
+python manage.py compilemessages
 CommandError: Can't find msgfmt. Make sure you have GNU gettext tools 0.15 or newer installed.
 ```
 
