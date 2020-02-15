@@ -25,3 +25,16 @@ https://github.com/python-pillow/Pillow/issues/3438#issuecomment-543812237
 ```sh
 $ export CPATH=`xcrun --show-sdk-path`/usr/include
 ```
+
+### `python manage.py compilemessages` 실행시 에러
+
+```
+CommandError: Can't find msgfmt. Make sure you have GNU gettext tools 0.15 or newer installed.
+```
+
+**해결법**
+mac os brew 설치되어있을 경우,([출처](https://stackoverflow.com/questions/23353113/django-admin-py-makemessages-not-working))
+
+```sh
+$ brew link gettext --force
+```
