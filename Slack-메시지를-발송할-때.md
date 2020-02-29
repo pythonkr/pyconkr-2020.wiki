@@ -1,6 +1,9 @@
 다음과 같이 메시지를 보내면 됩니다 :)
 
 ```py
+from slacker import Slacker
+
+
 token = config.SLACK_TOKEN
 if token:
     slack = Slacker(token)
